@@ -16,8 +16,3 @@
 - Анализ нескольких чисел подряд: после каждого анализа программа спрашивает «Проверить ещё одно число? (да/нет)».
 - Определение полного квадрата.
 
-### Запуск
-```bash
-git clone https://github.com/druss741/practiceproga5sem.git
-cd practiceproga5sem
-python pr1.py
